@@ -1,5 +1,6 @@
 
-## Chromium Tribe
+
+# Chromium Tribe
 
 A simple informational website introducing the Chromium Tribe, explaining its membership rules, and providing an interactive tool to preview and copy a member name tag.
 
