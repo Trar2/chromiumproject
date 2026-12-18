@@ -1,0 +1,750 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111820">
+  <meta name="description" content="تعرف على قبيلة كروميوم وشروط الانضمام إليها">
+  <link rel="icon" type="image/svg+xml" href="chromium-icon.svg">
+  <title>قبيلة كروميوم.</title>
+  <style>
+    @font-face {
+      font-family: "IBM Plex Sans Arabic";
+      src: url("fonts/IBMPlexSansArabic-Regular.woff2") format("woff2");
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans Arabic";
+      src: url("fonts/IBMPlexSansArabic-Medium.woff2") format("woff2");
+      font-style: normal;
+      font-weight: 500;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans Arabic";
+      src: url("fonts/IBMPlexSansArabic-SemiBold.woff2") format("woff2");
+      font-style: normal;
+      font-weight: 600;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans Arabic";
+      src: url("fonts/IBMPlexSansArabic-Bold.woff2") format("woff2");
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans";
+      src: url("fonts/IBMPlexSans-Regular.woff2") format("woff2");
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans";
+      src: url("fonts/IBMPlexSans-Medium.woff2") format("woff2");
+      font-style: normal;
+      font-weight: 500;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans";
+      src: url("fonts/IBMPlexSans-SemiBold.woff2") format("woff2");
+      font-style: normal;
+      font-weight: 600;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans";
+      src: url("fonts/IBMPlexSans-Bold.woff2") format("woff2");
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+    }
+
+    :root {
+      color-scheme: dark;
+      --ink: #edf1f6;
+      --muted: #b8c2ce;
+      --line: #3c4a59;
+      --paper: #1c2733;
+      --ground: #141c25;
+      --blue: #afc4ed;
+      --blue-soft: #202d3c;
+      --focus: #d4e0f5;
+      --button-ink: #182433;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      background:
+        radial-gradient(ellipse at 82% 4%, rgba(89, 116, 157, .22), transparent 32rem),
+        radial-gradient(ellipse at 4% 62%, rgba(51, 89, 112, .13), transparent 34rem),
+        linear-gradient(145deg, #18232e 0%, #121a23 48%, #17222c 100%);
+      scroll-behavior: smooth;
+      scrollbar-color: #5b6979 var(--ground);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(ellipse at 12% 48%, rgba(73, 96, 128, .08), transparent 34rem), transparent;
+      color: var(--ink);
+      font-family: "IBM Plex Sans Arabic", "IBM Plex Sans", sans-serif;
+      font-size: 1.06rem;
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    :lang(en) { font-family: "Segoe UI", system-ui, sans-serif; }
+
+    ::selection { background: #394c6b; color: #fff; }
+
+    main {
+      width: min(100% - 40px, 1120px);
+      margin-inline: auto;
+      padding: 0 0 44px;
+    }
+
+    .masthead {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 20px;
+      padding: 20px 0 16px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .masthead-tools { display: flex; align-items: center; gap: 16px; }
+
+    .page-language {
+      display: inline-flex;
+      gap: 4px;
+      padding: 3px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+    }
+
+    .page-language button {
+      min-height: 32px;
+      padding: 3px 9px;
+      border: 0;
+      border-radius: 4px;
+      background: transparent;
+      color: var(--muted);
+      font-size: .8rem;
+    }
+
+    .page-language button[aria-pressed="true"] { background: var(--blue); color: var(--button-ink); }
+
+    .wordmark {
+      color: var(--ink);
+      font-size: .96rem;
+      font-weight: 750;
+      text-decoration: none;
+    }
+
+
+    .masthead-label {
+      margin: 0;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    .hero {
+      max-width: 760px;
+      padding: clamp(38px, 7vw, 72px) 0 32px;
+    }
+
+    h1 {
+      margin: 0;
+      color: var(--ink);
+      font-size: clamp(2.35rem, 7vw, 4.1rem);
+      font-weight: 760;
+      line-height: 1.22;
+    }
+
+    .intro {
+      max-width: 62ch;
+      margin: 18px 0 0;
+      color: var(--muted);
+      font-size: clamp(1rem, 2vw, 1.12rem);
+    }
+
+    .specimen {
+      margin: 0 0 42px;
+      padding: 22px 24px 24px;
+      background: var(--blue-soft);
+      border: 1px solid #3d5068;
+    }
+
+    .specimen-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 18px;
+      margin-bottom: 13px;
+    }
+
+    .specimen h2,
+    .conditions h2 {
+      margin: 0;
+      font-size: 1.12rem;
+      font-weight: 750;
+      line-height: 1.5;
+    }
+
+    .example-note {
+      margin: 0;
+      color: var(--muted);
+      font-size: .88rem;
+    }
+
+    .preview-line {
+      display: block;
+      width: 100%;
+      min-height: 58px;
+      padding: 5px 0 10px;
+      border: 0;
+      border-bottom: 2px solid var(--blue);
+      border-radius: 0;
+      background: transparent;
+      color: var(--ink);
+      font: inherit;
+      font-size: clamp(1.35rem, 4vw, 2rem);
+      font-weight: 700;
+      line-height: 1.5;
+      text-align: start;
+    }
+
+    .preview-line:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 5px;
+    }
+
+    .controls {
+      display: grid;
+      grid-template-columns: 1fr 1fr auto;
+      gap: 14px;
+      align-items: end;
+      margin-top: 19px;
+    }
+
+    .field {
+      display: grid;
+      gap: 5px;
+      min-width: 0;
+    }
+
+    .field label {
+      color: var(--muted);
+      font-size: .96rem;
+      font-weight: 650;
+    }
+
+    .field input {
+      width: 100%;
+      min-height: 44px;
+      padding: 8px 11px;
+      border: 1px solid #536477;
+      border-radius: 5px;
+      background: #121a22;
+      color: var(--ink);
+      font: inherit;
+      caret-color: var(--blue);
+    }
+
+    .field input::placeholder { color: #aebccb; opacity: 1; }
+
+    button {
+      min-height: 44px;
+      padding: 8px 15px;
+      border: 1px solid var(--blue);
+      border-radius: 5px;
+      background: var(--blue);
+      color: var(--button-ink);
+      font: inherit;
+      font-size: .92rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    button:hover { background: #bed0f5; border-color: #bed0f5; }
+    button:focus-visible, input:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+
+    .condition-copy { display: grid; gap: 3px; }
+    .condition-en { display: none; color: var(--muted); font-size: .93rem; }
+    html[lang="en"] .condition-copy > [data-ar] { display: none; }
+    html[lang="en"] .condition-en { display: block; }
+    .browser-name { font-weight: 700; white-space: nowrap; unicode-bidi: isolate; }
+    .name-error, .easter-egg {
+      margin: 11px 0 0;
+      padding: 10px 12px;
+      border-inline-start: 3px solid #e4a1a1;
+      background: #2a2228;
+      color: #f4d5d5;
+    }
+    .name-error[hidden], .easter-egg[hidden] { display: none; }
+    .easter-egg { border-color: var(--blue); background: #202b39; color: var(--ink); }
+    .rejection-screen {
+      position: fixed;
+      z-index: 20;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background:
+        radial-gradient(ellipse at 50% 38%, rgba(89, 116, 157, .22), transparent 34rem),
+        var(--ground);
+      text-align: center;
+    }
+    .rejection-screen.is-visible { animation: screen-arrive .82s cubic-bezier(.2,.7,.2,1) both; }
+    .rejection-screen[hidden] { display: none; }
+    .rejection-card { width: min(100%, 580px); }
+    @keyframes screen-arrive {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .browser-joke {
+      width: 88px;
+      height: 68px;
+      margin: 0 auto 28px;
+      border: 1px solid #607187;
+      border-radius: 9px;
+      background: #202d3c;
+      box-shadow: 0 18px 60px rgba(0, 0, 0, .22);
+      position: relative;
+    }
+    .browser-joke::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto;
+      height: 17px;
+      border-bottom: 1px solid #46566a;
+      background: radial-gradient(circle at 10px 8px, #afc4ed 2px, transparent 2.5px), radial-gradient(circle at 19px 8px, #71839c 2px, transparent 2.5px), radial-gradient(circle at 28px 8px, #71839c 2px, transparent 2.5px);
+    }
+    .browser-joke::after {
+      content: "×";
+      position: absolute;
+      inset: 17px 0 0;
+      display: grid;
+      place-items: center;
+      color: var(--blue);
+      font: 500 2.5rem/1 "Segoe UI", system-ui, sans-serif;
+    }
+    .rejection-message { margin: 0; font-size: clamp(1.6rem, 5vw, 2.6rem); line-height: 1.45; }
+    .rejection-return { margin-top: 28px; }
+    .name-hint { margin: 2px 0 0; color: var(--muted); font-size: .82rem; }
+    [aria-invalid="true"] { border-color: #afc4ed !important; box-shadow: 0 0 0 1px rgba(175,196,237,.28); }
+
+    .copy-status {
+      min-height: 1.6em;
+      margin: 7px 0 0;
+      color: #c5d5f5;
+      font-size: .86rem;
+    }
+
+    .conditions { max-width: 820px; }
+
+    .conditions h2 {
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+      font-size: 1.35rem;
+    }
+
+    .conditions ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .conditions li {
+      display: grid;
+      grid-template-columns: 14px minmax(0, 1fr);
+      gap: 13px;
+      align-items: start;
+      padding: 15px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 1.04rem;
+      opacity: 1;
+    }
+
+    html[dir="ltr"] .conditions li { --enter-direction: -24px; }
+    html[dir="rtl"] .conditions li { --enter-direction: 24px; }
+    @keyframes condition-enter {
+      from { opacity: .3; filter: blur(4px); transform: translateX(var(--enter-direction)); }
+      to { opacity: 1; filter: blur(0); transform: translateX(0); }
+    }
+    .conditions li.is-visible { animation: condition-enter .82s cubic-bezier(.22,.61,.36,1) both; }
+    .page-content { transition: opacity .45s ease, filter .45s ease, transform .45s ease; }
+    .page-content.is-switching { opacity: .68; filter: blur(5px); transform: translateY(3px); }
+    @keyframes section-arrive {
+      from { opacity: .45; filter: blur(4px); transform: translateX(var(--section-direction, 0)) translateY(4px); }
+      to { opacity: 1; filter: blur(0); transform: translateX(0) translateY(0); }
+    }
+    .page-content > .masthead.is-visible,
+    .page-content > section.is-visible,
+    .page-content > footer.is-visible { animation: section-arrive .82s cubic-bezier(.22,.61,.36,1) both; }
+    html[dir="rtl"] .page-content > section,
+    html[dir="rtl"] .page-content > footer { --section-direction: 18px; }
+    html[dir="ltr"] .page-content > section,
+    html[dir="ltr"] .page-content > footer { --section-direction: -18px; }
+
+    .conditions li::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      margin-top: .72em;
+      border-radius: 50%;
+      background: var(--blue);
+    }
+
+    .conditions li:first-child { font-weight: 650; }
+
+    footer {
+      margin-top: 30px;
+      color: var(--muted);
+      font-size: .85rem;
+    }
+
+    @media (max-width: 640px) {
+      body { font-size: 1rem; line-height: 1.75; }
+      main { width: calc(100% - 32px); padding-bottom: 28px; }
+      .masthead { align-items: center; gap: 8px; padding: 13px 0 11px; }
+      .masthead-tools { gap: 8px; }
+      .masthead-label { display: none; }
+      .wordmark { font-size: .98rem; }
+      .page-language { padding: 2px; }
+      .page-language button { min-height: 38px; min-width: 42px; }
+      .hero { max-width: none; padding: 32px 0 22px; }
+      h1 { max-width: 15ch; font-size: clamp(2rem, 8.5vw, 2.65rem); line-height: 1.28; }
+      .intro { max-width: 40ch; margin-top: 12px; font-size: 1rem; line-height: 1.8; }
+      .specimen { padding: 19px 16px 18px; margin-bottom: 32px; border-radius: 12px; }
+      .specimen-head { display: grid; gap: 3px; margin-bottom: 12px; }
+      .specimen h2 { font-size: 1.1rem; }
+      .example-note { margin-top: 0; font-size: .9rem; }
+      .preview-line { min-height: 58px; padding-block: 5px 11px; font-size: clamp(1.4rem, 6vw, 1.8rem); }
+      .controls { grid-template-columns: minmax(0, 1fr); gap: 13px; margin-top: 18px; }
+      .field { gap: 6px; }
+      .field label { font-size: .96rem; }
+      .field input { min-height: 50px; padding: 10px 12px; font-size: 1rem; }
+      .name-hint { font-size: .87rem; }
+      .controls button { width: 100%; min-height: 50px; margin-top: 2px; }
+      .copy-status { min-height: 0; }
+      .conditions { width: 100%; }
+      .conditions h2 { padding-bottom: 10px; font-size: 1.28rem; }
+      .conditions li { grid-template-columns: 12px minmax(0, 1fr); gap: 9px; padding: 15px 0; font-size: 1rem; line-height: 1.8; }
+      .conditions li::before { margin-top: .77em; }
+      .condition-copy { overflow-wrap: anywhere; }
+      .condition-en { font-size: .97rem; }
+      footer { padding: 8px 0 12px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .rejection-screen { animation: none; }
+      .conditions li, .page-content, .rejection-screen.is-visible { transition: none; animation: none; transform: none; filter: none; opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <main id="top" class="page-content">
+    <header class="masthead">
+      <a class="wordmark" href="#top" data-ar="كروميوم بلينك" data-en="Chromium Blink">كروميوم بلينك</a>
+      <div class="masthead-tools">
+        <p class="masthead-label" data-ar="دليل العضوية" data-en="Membership guide">دليل العضوية</p>
+        <div class="page-language" role="group" aria-label="Page language">
+          <button type="button" data-page-language="ar" aria-pressed="true" lang="ar">عربي</button>
+          <button type="button" data-page-language="en" aria-pressed="false" lang="en">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero" aria-labelledby="page-title">
+      <h1 id="page-title" data-ar="قبيلة كروميوم" data-en="Chromium Tribe">قبيلة كروميوم</h1>
+      <p class="intro" data-ar="مجموعة يتعرّف أعضاؤها بإشارة بجانب الاسم. تعرّف على طريقة كتابة العلامة وشروط الانضمام." data-en="A community where members display a tag by their name. Learn how to use yours and what it takes to join.">مجموعة يتعرّف أعضاؤها بإشارة بجانب الاسم. تعرّف على طريقة كتابة العلامة وشروط الانضمام.</p>
+    </section>
+
+    <section class="specimen" aria-labelledby="specimen-title">
+      <div class="specimen-head">
+        <h2 id="specimen-title" data-ar="جرّب علامة اسمك" data-en="Preview your member tag">جرّب علامة اسمك</h2>
+        <p class="example-note" data-ar="مثال قابل للتعديل — لا توجد صيغة واحدة مفروضة" data-en="Customize the sample. Choose a format that works for you.">مثال قابل للتعديل — لا توجد صيغة واحدة مفروضة</p>
+      </div>
+
+      <input class="preview-line" id="member-preview" type="text" value="اسمك · كروميوم" readonly aria-label="معاينة اسمك مع علامة العضوية" dir="auto">
+
+      <div class="controls">
+        <div class="field">
+          <label for="member-name" data-ar="اسمك" data-en="Your name">اسمك</label>
+          <input id="member-name" type="text" placeholder="اكتب اسمك" autocomplete="off" lang="ar" dir="rtl" aria-describedby="name-hint name-error" maxlength="40">
+          <p class="name-hint" id="name-hint" data-ar="اكتب اسمك بالعربية." data-en="Enter your name in English.">اكتب اسمك بالعربية.</p>
+        </div>
+        <div class="field">
+          <label for="member-mark" data-ar="إشارة العضوية التي تختارها" data-en="Your membership sign">إشارة العضوية التي تختارها</label>
+          <input id="member-mark" type="text" placeholder="كروميوم" autocomplete="off" lang="ar" dir="rtl" maxlength="40">
+        </div>
+        <button type="button" id="copy-example" data-ar="نسخ المثال" data-en="Copy sample">نسخ المثال</button>
+      </div>
+      <p class="name-error" id="name-error" role="alert" hidden></p>
+      <p class="copy-status" id="copy-status" aria-live="polite"></p>
+    </section>
+
+    <section class="conditions" aria-labelledby="conditions-title">
+      <h2 id="conditions-title" data-ar="شروط الانضمام" data-en="Membership rules">شروط الانضمام</h2>
+      <ul>
+        <li><div class="condition-copy"><span data-ar="تحط جنب اسمك أي إشارة تدل أنك كروميوم، بالعربي أو بالإنجليزي." data-en="Show your Chromium pride with a tag next to your name, in Arabic or English.">تحط جنب اسمك أي إشارة تدل أنك كروميوم، بالعربي أو بالإنجليزي.</span><span class="condition-en" lang="en" dir="ltr">Show your Chromium pride with a tag next to your name, in Arabic or English.</span></div></li>
+        <li><div class="condition-copy"><span data-ar="تقطع علاقتك مع أي شخص يستخدم فايرفوكس أو أي متصفح مبني عليه حتى لو كان أخوك." data-en="No Firefox users in your circle, or Firefox-based browsers, even if it’s family.">تقطع علاقتك مع أي شخص يستخدم <bdi class="browser-name" lang="en" dir="ltr">Firefox</bdi> أو أي متصفح مبني عليه حتى لو كان أخوك.</span><span class="condition-en" lang="en" dir="ltr">No Firefox users in your circle, or Firefox-based browsers, even if it’s family.</span></div></li>
+        <li><div class="condition-copy"><span data-ar="تكون معاديًا لـ فايرفوكس ومستخدميه." data-en="Be proudly anti-Firefox, and keep the banter going.">تكون معاديًا لـ <bdi class="browser-name" lang="en" dir="ltr">Firefox</bdi> ومستخدميه.</span><span class="condition-en" lang="en" dir="ltr">Be proudly anti-Firefox, and keep the banter going.</span></div></li>
+        <li><div class="condition-copy"><span data-ar="الالتزام بالاحترام وحسن التعامل." data-en="Treat others with respect and kindness.">الالتزام بالاحترام وحسن التعامل.</span><span class="condition-en" lang="en" dir="ltr">Treat others with respect and kindness.</span></div></li>
+        <li><div class="condition-copy"><span data-ar="القبول فقط للمسلمين وأهل الكتاب." data-en="Membership is open to Muslims only.">القبول فقط للمسلمين وأهل الكتاب.</span><span class="condition-en" lang="en" dir="ltr">Membership is open to Muslims only.</span></div></li>
+        <li><div class="condition-copy"><span data-ar="لا نهتم بالعرق أو الأصل ولا يوجد لدينا تمييز على أساس العرق." data-en="Everyone is welcome, regardless of race or background. Discrimination has no place here.">لا نهتم بالعرق أو الأصل ولا يوجد لدينا تمييز على أساس العرق.</span><span class="condition-en" lang="en" dir="ltr">Everyone is welcome, regardless of race or background. Discrimination has no place here.</span></div></li>
+        <li><div class="condition-copy"><span data-ar="نقبل مستخدمين أي متصفح مبني على كروميوم." data-en="Users of any Chromium-based browser are welcome.">نقبل مستخدمين أي متصفح مبني على كروميوم.</span><span class="condition-en" lang="en" dir="ltr">Users of any Chromium-based browser are welcome.</span></div></li>
+      </ul>
+    </section>
+
+    <footer data-ar="كروميوم · دليل العضوية" data-en="Chromium · Membership guide">كروميوم · دليل العضوية</footer>
+  </main>
+
+  <section class="rejection-screen" id="rejection-screen" aria-live="assertive" aria-label="Rejected name" hidden>
+    <div class="rejection-card">
+      <div class="browser-joke" aria-hidden="true"></div>
+      <p class="rejection-message" id="egg-message"></p>
+      <button type="button" class="rejection-return" id="rejection-return" data-ar="رجوع وتعديل الاسم" data-en="Go back and edit your name">رجوع وتعديل الاسم</button>
+    </div>
+  </section>
+
+  <script>
+    (() => {
+      const pageContent = document.querySelector(".page-content");
+      const animatedSections = [...document.querySelectorAll(".masthead, .page-content > section, .page-content > footer")];
+      const conditionItems = [...document.querySelectorAll(".conditions li")];
+      let userHasScrolled = false;
+      window.addEventListener("scroll", () => { userHasScrolled = true; }, { passive: true, once: true });
+      document.documentElement.classList.add("has-motion");
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            if (conditionItems.includes(entry.target) && !userHasScrolled) {
+              observer.unobserve(entry.target);
+              return;
+            }
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          });
+        }, { threshold: 0.05, rootMargin: "0px" });
+        [...animatedSections, ...conditionItems].forEach((item) => observer.observe(item));
+      } else {
+        [...animatedSections, ...conditionItems].forEach((item) => item.classList.add("is-visible"));
+      }
+      const nameInput = document.querySelector("#member-name");
+      const markInput = document.querySelector("#member-mark");
+      const preview = document.querySelector("#member-preview");
+      const status = document.querySelector("#copy-status");
+      const error = document.querySelector("#name-error");
+      const egg = document.querySelector("#rejection-screen");
+      const eggMessage = document.querySelector("#egg-message");
+      const returnButton = document.querySelector("#rejection-return");
+      const copyButton = document.querySelector("#copy-example");
+      const languageButtons = [...document.querySelectorAll("[data-page-language]")];
+      const defaults = {
+        ar: { name: "اسمك", namePlaceholder: "اكتب اسمك", mark: "كروميوم", nameLabel: "اسمك", markLabel: "إشارة العضوية التي تختارها", copy: "نسخ المثال", error: "اكتب اسمك بحروف عربية فقط." },
+        en: { name: "Your name", namePlaceholder: "Your name", mark: "Chromium", nameLabel: "Your name", markLabel: "Your membership sign", copy: "Copy sample", error: "Use English letters only." }
+      };
+      const rejectionMessages = [
+        ["حظ أوفر يا الفاير إنسان.", "Better luck next time, Firefox human."],
+        ["فايرفوكس دخل الصفحة… وعلّق عند التحميل.", "Firefox opened the page… and got stuck loading."],
+        ["الاسم احترق. فايرفوكس قال: مو أنا!", "Name caught fire. Firefox said: wasn’t me!"],
+        ["كروميوم: الاسم مرفوض. فايرفوكس: يحاول الاتصال…", "Chromium: name rejected. Firefox: still connecting…"],
+        ["حتى زر الرجوع في فايرفوكس ما يرجعك من هالاسم.", "Even Firefox’s back button can’t undo that name."],
+        ["فايرفوكس أبطأ من إننا نقبل الاسم.", "Firefox is slower than this name check."],
+        ["الاسم يحتاج تحديث… فايرفوكس يحتاج أكثر.", "This name needs an update. Firefox needs several."],
+        ["فايرفوكس حاول يفتح الاسم بتبويب جديد.", "Firefox tried opening that name in a new tab."],
+        ["404: اسم كروميوم غير موجود. فايرفوكس موجود للأسف.", "404: Chromium member not found. Firefox still here, unfortunately."],
+        ["الاسم هذا يستهلك بطارية أكثر من فايرفوكس.", "That name drains more battery than Firefox."],
+        ["فايرفوكس طلب استراحة بعد ما شاف الاسم.", "Firefox requested a break after seeing that name."],
+        ["جرّب اسمًا ثانيًا قبل ما يفتح فايرفوكس 47 تبويب.", "Pick another name before Firefox opens 47 tabs."],
+        ["الاسم ما اجتاز الفحص. فايرفوكس اجتاز؟ لا.", "Name check failed. Did Firefox pass? Also no."],
+        ["فايرفوكس يحمّل العذر… يرجى الانتظار.", "Firefox is loading an excuse… please wait."],
+        ["هذا الاسم يحتاج إعادة تشغيل. فايرفوكس يحتاج إعادة نظر.", "This name needs a restart. Firefox needs a rethink."],
+        ["حتى وضع التصفح الخاص ما يخفي إنك فاير.", "Even private browsing can’t hide that Firefox energy."],
+        ["الاسم مرفوض من لجنة كروميوم. فايرفوكس لم يحضر.", "Rejected by the Chromium committee. Firefox didn’t show up."],
+        ["فايرفوكس قال الاسم مقبول… لذلك رفضناه.", "Firefox approved the name… so we rejected it."],
+        ["الاسم هذا فتح نافذة منبثقة. سكّرها واختر غيره.", "That name opened a pop-up. Close it and choose another."],
+        ["كروميوم أسرع من قرار فايرفوكس بقبولك.", "Chromium decided faster than Firefox could approve you."],
+        ["فاير؟ لا يا صاحبي. حتى فايرفوكس مو داخل.", "Fire? Not today. Even Firefox isn’t getting in."],
+        ["فايرفوكس ضيّع الاسم بين الإضافات.", "Firefox lost the name among its extensions."],
+        ["محاولة نارية… بس مو من جماعتنا.", "A fiery attempt… but not our kind of browser."],
+        ["الاسم رُفض. فايرفوكس أرسل إشعارًا متأخرًا.", "Name rejected. Firefox sent a late notification."],
+        ["تبويب فايرفوكس هذا انتهى. ارجع واختر اسمًا ثانيًا.", "This Firefox tab is done. Go back and pick another name."]
+      ].map(([ar, en]) => ({ ar, en }));
+      let language = "ar";
+      let lastMessage = -1;
+      let validationTimer;
+
+      function refreshPreview() {
+        const fallback = defaults[language];
+        const name = nameInput.value.trim() || (language === "ar" ? "اسمك هنا" : "Your name here");
+        const mark = markInput.value.trim() || fallback.mark;
+        preview.value = `${name} · ${mark}`;
+        preview.lang = "en";
+        preview.dir = "auto";
+      }
+
+      function containsFire(value) {
+        const normalized = value.normalize("NFKC").toLocaleLowerCase();
+        return normalized.includes("فاير") || normalized.includes("fire");
+      }
+
+      function isEnglishName(value) {
+        return /^[A-Za-z]+(?:[ '-][A-Za-z]+)*$/.test(value.trim());
+      }
+
+      function isArabicName(value) {
+        return /^[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]+(?:[ \u0640'’-][\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]+)*$/.test(value.trim());
+      }
+
+      function showRejection() {
+        let index = Math.floor(Math.random() * rejectionMessages.length);
+        if (rejectionMessages.length > 1 && index === lastMessage) index = (index + 1) % rejectionMessages.length;
+        lastMessage = index;
+        eggMessage.textContent = rejectionMessages[index][language];
+        eggMessage.lang = language;
+        eggMessage.dir = language === "ar" ? "rtl" : "ltr";
+        egg.hidden = false;
+        egg.classList.remove("is-visible");
+        requestAnimationFrame(() => egg.classList.add("is-visible"));
+        error.hidden = true;
+        nameInput.setAttribute("aria-invalid", "true");
+        egg.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "nearest" });
+      }
+
+      function validateName() {
+        const value = nameInput.value.trim();
+        const mark = markInput.value.trim();
+        if (containsFire(value) || containsFire(mark)) {
+          showRejection();
+          return false;
+        }
+        egg.hidden = true;
+        const validForLanguage = language === "ar" ? isArabicName(value) : isEnglishName(value);
+        if (value && !validForLanguage) {
+          nameInput.setAttribute("aria-invalid", "true");
+          error.textContent = defaults[language].error;
+          error.hidden = false;
+          return false;
+        }
+        nameInput.removeAttribute("aria-invalid");
+        error.hidden = true;
+        return true;
+      }
+
+      nameInput.addEventListener("input", () => {
+        refreshPreview();
+        egg.hidden = true;
+        nameInput.removeAttribute("aria-invalid");
+        error.hidden = true;
+        status.textContent = "";
+        clearTimeout(validationTimer);
+        if (nameInput.value.trim() || markInput.value.trim()) validationTimer = setTimeout(validateName, 450);
+      });
+      markInput.addEventListener("input", () => {
+        refreshPreview();
+        egg.hidden = true;
+        nameInput.removeAttribute("aria-invalid");
+        error.hidden = true;
+        status.textContent = "";
+        clearTimeout(validationTimer);
+        if (nameInput.value.trim() || markInput.value.trim()) validationTimer = setTimeout(validateName, 450);
+      });
+
+      function selectLanguage(button) {
+          language = button.dataset.pageLanguage;
+          pageContent.classList.add("is-switching");
+          document.documentElement.lang = language;
+          document.documentElement.dir = language === "ar" ? "rtl" : "ltr";
+          document.title = language === "ar" ? "قبيلة كروميوم." : "Chromium Tribe.";
+          document.querySelector('meta[name="description"]').content = language === "ar"
+            ? "تعرف على قبيلة كروميوم وشروط الانضمام إليها"
+            : "Learn about the Chromium tribe and its membership rules.";
+          document.querySelectorAll("[data-ar][data-en]").forEach((element) => {
+            element.textContent = element.dataset[language];
+            element.lang = language;
+          });
+          languageButtons.forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
+          nameInput.placeholder = defaults[language].namePlaceholder;
+          markInput.placeholder = defaults[language].mark;
+          nameInput.lang = language;
+          nameInput.dir = language === "ar" ? "rtl" : "ltr";
+          markInput.lang = language;
+          markInput.dir = language === "ar" ? "rtl" : "ltr";
+          nameInput.labels[0].textContent = defaults[language].nameLabel;
+          markInput.labels[0].textContent = defaults[language].markLabel;
+          nameInput.labels[0].lang = language;
+          markInput.labels[0].lang = language;
+          copyButton.textContent = defaults[language].copy;
+          copyButton.lang = language;
+          preview.setAttribute("aria-label", language === "ar" ? "معاينة اسمك مع علامة العضوية" : "Preview of your name with a membership sign");
+          if (!egg.hidden) eggMessage.textContent = rejectionMessages[lastMessage][language];
+          if (!error.hidden) error.textContent = defaults[language].error;
+          status.lang = language;
+          status.textContent = "";
+          refreshPreview();
+          setTimeout(() => pageContent.classList.remove("is-switching"), 450);
+      }
+
+      languageButtons.forEach((button) => {
+        let holdTimer;
+        let changedOnHold = false;
+        button.addEventListener("pointerdown", () => {
+          changedOnHold = false;
+          holdTimer = setTimeout(() => {
+            changedOnHold = true;
+            selectLanguage(button);
+          }, 820);
+        });
+        ["pointerup", "pointerleave", "pointercancel"].forEach((eventName) => {
+          button.addEventListener(eventName, () => clearTimeout(holdTimer));
+        });
+        button.addEventListener("click", (event) => {
+          if (changedOnHold) {
+            event.preventDefault();
+            changedOnHold = false;
+            return;
+          }
+          selectLanguage(button);
+        });
+      });
+
+      returnButton.addEventListener("click", () => {
+        egg.hidden = true;
+        nameInput.focus();
+      });
+
+      nameInput.addEventListener("keydown", (event) => {
+        if (event.key === "Enter") validateName();
+      });
+
+      copyButton.addEventListener("click", async () => {
+        if (!validateName()) return;
+        try {
+          await navigator.clipboard.writeText(preview.value);
+          status.textContent = language === "ar" ? "تم نسخ المثال." : "Sample copied.";
+        } catch {
+          preview.focus();
+          preview.select();
+          status.textContent = language === "ar"
+            ? "تعذّر النسخ تلقائيًا. تم تحديد المثال لتنسخه يدويًا."
+            : "Could not copy automatically. The sample is selected for manual copying.";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
