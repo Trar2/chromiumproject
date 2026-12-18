@@ -6,8 +6,7 @@
 An interactive Arabic and English website for the Chromium Tribe.
 
 ![HTML5](https://img.shields.io/badge/HTML5-orange?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-yellow?logo=javascript&logoColor=black)
+
 ![License](https://img.shields.io/badge/License-Apache--2.0-blue)
 
 </div>
@@ -23,16 +22,6 @@ A static website introducing the **Chromium Tribe** and its membership rules. It
 يدعم الموقع اللغتين العربية والإنجليزية، مع تخطيطي الكتابة من اليمين إلى اليسار (RTL) ومن اليسار إلى اليمين (LTR).
 
 The website supports Arabic and English, including right-to-left (RTL) and left-to-right (LTR) layouts.
-
-## ✨ المميزات | Features
-
-- 🌐 **لغتان:** التبديل بين العربية والإنجليزية.
-- 🪪 **معاينة مباشرة:** معاينة اسم العضو وإشارة العضوية أثناء الكتابة.
-- 📋 **نسخ سريع:** نسخ الاسم والإشارة إلى الحافظة.
-- 🔎 **التحقق من الاسم:** التحقق من توافق الأحرف مع اللغة المختارة.
-- 🚫 **رسائل رفض تفاعلية:** الأسماء أو الإشارات التي تحتوي على `fire` أو `فاير` تعرض شاشة رفض برسالة عشوائية.
-- 📱 **تصميم متجاوب:** مناسب للشاشات الكبيرة والهواتف.
-- ♿ **مراعاة إمكانية الوصول:** تسميات للحقول ومؤشرات تركيز ودعم إعداد تقليل الحركة.
 
 ## 🖥️ التشغيل | Getting Started
 
