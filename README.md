@@ -1,4 +1,5 @@
-Chromium Tribe
+## Chromium Tribe
+
 A simple informational website introducing the Chromium Tribe, explaining its membership rules, and providing an interactive tool to preview and copy a member name tag.
 
 The website is bilingual (Arabic and English) and supports both right-to-left (RTL) and left-to-right (LTR) layouts.
